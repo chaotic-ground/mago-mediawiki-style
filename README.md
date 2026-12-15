@@ -43,12 +43,12 @@ The numbers below are written by the Parity workflow after every run.
 
 <!-- METRICS:START -->
 
-- Measured: 2026-12-14
+- Measured: 2026-12-15
 - mago 1.66.3
-- MediaWiki: [wikimedia/mediawiki@b7c53bb](https://github.com/wikimedia/mediawiki/commit/b7c53bbf0873bfd65d3d60261c09a1f199ff29bb)
+- MediaWiki: [wikimedia/mediawiki@53c5d2e](https://github.com/wikimedia/mediawiki/commit/53c5d2e1232aad8cb6ece617c944590d499285e7)
 - PHP version: 8.5
-- Files mago would change: **5549** of 5746 PHP files
-- 5549 files changed, 354004 insertions(+), 332763 deletions(-)
+- Files mago would change: **5550** of 5747 PHP files
+- 5550 files changed, 354089 insertions(+), 332838 deletions(-)
 
 First 20 lines of the diff:
 
